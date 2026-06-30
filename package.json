@@ -1,0 +1,13 @@
+{
+  "name": "shopnova",
+  "version": "1.0.0",
+  "description": "ShopNova – Full-Stack Capstone E-commerce Product Catalog",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev":   "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": ["ecommerce","product-catalog","frontend","spa","javascript"],
+  "author": "ShopNova Team",
+  "license": "MIT"
+}
